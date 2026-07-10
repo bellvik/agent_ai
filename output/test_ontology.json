@@ -1,0 +1,61 @@
+{
+  "title": "Тестовый рассказ",
+  "genre": "Драма",
+  "theme": "Выбор между карьерой и семьёй",
+  "characters": {
+    "ivan": {
+      "full_name": "Иван Петров",
+      "role": "protagonist",
+      "current_state": {
+        "location": "улица",
+        "emotion": "решимость",
+        "physical_condition": null
+      },
+      "knowledge": [
+        "Мария ушла"
+      ]
+    }
+  },
+  "world_facts": [],
+  "timeline": [
+    {
+      "event_id": "evt_001",
+      "scene": 1,
+      "time": "18:00",
+      "description": "Иван возвращается домой",
+      "participants": [
+        "ivan"
+      ],
+      "location": "улица → кухня"
+    }
+  ],
+  "current_scene": 1,
+  "total_scenes": 5,
+  "changelog": [
+    {
+      "timestamp": "2026-07-10T23:00:55.112276",
+      "action": "initialize",
+      "description": "Инициализация онтологии"
+    },
+    {
+      "timestamp": "2026-07-10T23:00:55.113276",
+      "action": "add_character",
+      "description": "Добавлен персонаж: Иван Петров"
+    },
+    {
+      "timestamp": "2026-07-10T23:00:55.113276",
+      "action": "update_character_state",
+      "description": "Обновлено состояние ivan"
+    },
+    {
+      "timestamp": "2026-07-10T23:00:55.113276",
+      "action": "add_timeline_event",
+      "description": "Событие: Иван возвращается домой"
+    },
+    {
+      "timestamp": "2026-07-10T23:00:55.113276",
+      "action": "set_scene",
+      "description": "Сцена 1/5"
+    }
+  ]
+}
